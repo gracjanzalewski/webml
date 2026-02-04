@@ -1,0 +1,28 @@
+{
+    "name": "@webml/core",
+    "version": "0.1.0",
+    "description": "A WebGPU-accelerated machine learning framework",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup src/index.ts --format cjs,esm --dts",
+        "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+        "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+    },
+    "keywords": [
+        "webgpu",
+        "machine-learning",
+        "deep-learning",
+        "neural-network"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "tsup": "^8.0.2",
+        "typescript": "^5.2.2"
+    }
+}

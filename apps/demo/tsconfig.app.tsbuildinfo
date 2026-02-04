@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/TrainingDemo.tsx","./src/XorDemo.tsx","./src/main.tsx","./src/components/ErrorBoundary.tsx","./src/components/Inspector.tsx","./src/lib/hooks/useModel.ts","./src/lib/hooks/useWebGPU.ts"],"version":"5.9.3"}
